@@ -2,8 +2,8 @@
 url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/terminal-setup.md
 title: "Terminal Setup"
 description: ""
-access_date: 2026-11-26T23:52:28.006Z
-current_date: 2026-11-26T23:52:28.006Z
+access_date: 2026-11-28T23:51:38.843Z
+current_date: 2026-11-28T23:51:38.843Z
 ---
 
 # Configure your terminal
@@ -226,6 +226,8 @@ Pi automatically detects OSC 8 hyperlinks, inline image protocols, and truecolor
 | Truecolor | `PI_TRUE_COLOR=1\|0\|auto` | `terminal.trueColor: true\|false\|"auto"` |
 
 Settings take precedence over environment variables. An unset value or `auto` preserves automatic detection.
+
+GNU screen forwards truecolor only with `truecolor on` in `~/.screenrc` (screen 4.7 or later), so Pi uses 256 colors when `TERM` starts with `screen`. If you enabled it, set `PI_TRUE_COLOR=1`.
 
 Only force a capability supported by the complete terminal path. Unsupported escape sequences can corrupt rendering. See [Environment Variables](environment-variables.md#pi-process-configuration) and [Settings](settings.md) for the canonical value definitions.
 
