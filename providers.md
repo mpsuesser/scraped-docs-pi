@@ -2,8 +2,8 @@
 url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/providers.md
 title: "Providers"
 description: ""
-access_date: 2026-11-25T08:01:14.704Z
-current_date: 2026-11-25T08:01:14.704Z
+access_date: 2026-11-30T11:15:11.773Z
+current_date: 2026-11-30T11:15:11.773Z
 ---
 
 # Providers
@@ -14,6 +14,8 @@ Most hosted providers support one or both of these authentication methods:
 - Provide an API key.
 
 Use `/login [provider]` to see the methods supported by a provider. Amazon Bedrock and Google Vertex AI can also use ambient cloud credentials.
+
+To use a plan you already pay for, see [Subscriptions](subscriptions.md).
 
 ## Authenticate interactively
 

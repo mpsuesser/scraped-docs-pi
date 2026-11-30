@@ -2,8 +2,8 @@
 url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/models.md
 title: "Models"
 description: ""
-access_date: 2026-11-27T08:59:28.916Z
-current_date: 2026-11-27T08:59:28.916Z
+access_date: 2026-11-30T11:15:11.773Z
+current_date: 2026-11-30T11:15:11.773Z
 ---
 
 # Choose a Model
@@ -14,7 +14,7 @@ For a built-in provider, start with `/login`, then choose a model with `/model`.
 
 | What you have | Recommended setup |
 |---|---|
-| A supported subscription | Sign in through `/login` |
+| A supported [subscription](subscriptions.md) | Sign in through `/login` |
 | A provider API key | Store it through `/login` or set its environment variable |
 | A local GGUF model | Connect Pi to the llama.cpp router |
 | An OpenAI-, Anthropic-, or Google-compatible endpoint | Add it to `models.json` |
