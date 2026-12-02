@@ -2,8 +2,8 @@
 url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/skills.md
 title: "Skills"
 description: ""
-access_date: 2026-09-22T14:50:05.312Z
-current_date: 2026-09-22T14:50:05.312Z
+access_date: 2026-12-02T17:18:16.418Z
+current_date: 2026-12-02T17:18:16.418Z
 ---
 
 # Skills
@@ -83,7 +83,7 @@ The Agent Skills specification defines these fields:
 | `license` | License name or bundled license file |
 | `compatibility` | Environment requirements |
 | `metadata` | Additional key-value metadata |
-| `allowed-tools` | Experimental pre-approved tool list |
+| `allowed-tools` | Experimental pre-approved tool list (parsed but ignored by Pi) |
 | `disable-model-invocation` | Hide the skill from automatic model selection |
 
 Names use lowercase letters, numbers, and hyphens, with no leading, trailing, or consecutive hyphens. They can contain at most 64 characters; descriptions can contain at most 1024.
