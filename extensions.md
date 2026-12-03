@@ -2,8 +2,8 @@
 url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/extensions.md
 title: "Extensions"
 description: ""
-access_date: 2026-11-25T08:01:14.704Z
-current_date: 2026-11-25T08:01:14.704Z
+access_date: 2026-12-03T09:21:52.595Z
+current_date: 2026-12-03T09:21:52.595Z
 ---
 
 > Pi can create extensions. Ask it to build one for your use case.
@@ -1705,6 +1705,23 @@ pi.on("session_start", async (_event, ctx) => {
   }
 });
 ```
+
+### pi.appendUsage(record)
+
+Record model usage that the session's own messages do not carry, such as a subagent that runs in its own session. Usage entries do not participate in LLM context and are not shown in the transcript, but the footer's cost, session stats and the per-model breakdown in `/session` count them. `kind` names the source and `note` optionally qualifies it.
+
+```typescript
+// After a subagent run, with `message` the child session's final assistant message
+pi.appendUsage({
+  kind: "subagent",
+  provider: message.provider,
+  model: message.model,
+  usage: message.usage,
+  note: "explorer",
+});
+```
+
+See [UsageEntry](session-format.md#usageentry) for the stored format.
 
 ### pi.setSessionName(name)
 
