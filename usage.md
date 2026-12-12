@@ -2,8 +2,8 @@
 url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/usage.md
 title: "Usage"
 description: ""
-access_date: 2026-10-13T18:20:35.964Z
-current_date: 2026-10-13T18:20:35.964Z
+access_date: 2026-12-12T14:40:49.449Z
+current_date: 2026-12-12T14:40:49.449Z
 ---
 
 # Use Pi in the terminal
@@ -22,7 +22,7 @@ Type a request and press `Enter` to send it. Use `Shift+Enter` to add a line, or
 
 To include files or images:
 
-- Type `@` to search for a file and add it to your prompt.
+- Type `@` to search for a file and insert its path into your prompt. The `@` only opens the search: selected files and folders are inserted as plain paths, and the search continues inside a selected folder.
 - Press `Tab` to complete a path.
 - Paste an image or drag it into a compatible terminal.
 
