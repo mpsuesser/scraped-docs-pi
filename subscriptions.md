@@ -2,8 +2,8 @@
 url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/subscriptions.md
 title: "Subscriptions"
 description: ""
-access_date: 2026-12-09T19:48:11.959Z
-current_date: 2026-12-09T19:48:11.959Z
+access_date: 2026-12-18T19:28:29.096Z
+current_date: 2026-12-18T19:28:29.096Z
 ---
 
 # Subscriptions
@@ -73,11 +73,11 @@ Use Gemini models on your Google AI Ultra plan.
 2. In the browser, continue with the Google account that has the AI Ultra plan and allow access.
 3. Pi shows "Google AI Ultra plan connected". Pick a model with `/model`.
 
-Models: Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 4 Carbon and Gemini 3.5 Flash-Lite.
+Models: Gemini Helium, Gemini Hydrogen, Gemini Neon, Gemini Carbon and Gemini 3.5 Flash-Lite.
 
 Good to know:
 
-- The plan includes a monthly allowance for Gemini models in Pi, shared by all four models. When it is used up, Pi stops and shows Google's message, with the reset time when Google sends one. Use a Gemini API key until then.
+- The plan includes a monthly allowance for Gemini models in Pi, shared by all five models. When it is used up, Pi stops and shows Google's message, with the reset time when Google sends one. Use a Gemini API key until then.
 - Google ends the sign-in after 7 days. Pi then asks you to run `/login` again.
 - Requests on the plan follow Google's [Unpaid Services terms](https://ai.google.dev/gemini-api/terms#unpaid-services): Google may log and review prompts and responses.
 - To use a Gemini API key instead, choose **Google** under API keys in `/login`, or set `GEMINI_API_KEY`. Those requests are billed to the key.
